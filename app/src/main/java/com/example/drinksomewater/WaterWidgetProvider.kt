@@ -1,4 +1,4 @@
-package com.example.drinksomewater
+package com.example.drinkup
 
 import android.app.PendingIntent
 import android.appwidget.AppWidgetManager
@@ -30,7 +30,7 @@ class WaterWidgetProvider : AppWidgetProvider() {
     }
 
     companion object {
-        const val ACTION_ADD_WATER = "com.example.drinksomewater.ADD_WATER"
+        const val ACTION_ADD_WATER = "com.example.drinkup.ADD_WATER"
 
         fun updateAppWidget(
             context: Context,

@@ -1,4 +1,4 @@
-package com.example.drinksomewater
+package com.example.drinkup
 
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult

@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.example.drinksomewater"
+    namespace = "com.example.drinkup"
     compileSdk {
         version = release(37)
     }
 
     defaultConfig {
-        applicationId = "com.example.drinksomewater"
+        applicationId = "com.example.drinkup"
         minSdk = 24
         targetSdk = 37
         versionCode = providers.gradleProperty("appVersionCode")

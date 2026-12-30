@@ -1,4 +1,4 @@
-package com.example.drinksomewater
+package com.example.drinkup
 
 import android.content.Context
 import android.content.SharedPreferences

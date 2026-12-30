@@ -1,4 +1,4 @@
-package com.example.drinksomewater.ui.theme
+package com.example.drinkup.ui.theme
 
 import androidx.compose.ui.graphics.Color
 

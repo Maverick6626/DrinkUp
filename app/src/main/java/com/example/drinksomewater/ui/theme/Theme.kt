@@ -1,4 +1,4 @@
-package com.example.drinksomewater.ui.theme
+package com.example.drinkup.ui.theme
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.MaterialTheme
@@ -36,7 +36,7 @@ private val DarkColors = darkColorScheme(
 )
 
 @Composable
-fun DrinkSomeWaterTheme(
+fun DrinkUpTheme(
     darkTheme: Boolean = isSystemInDarkTheme(),
     content: @Composable () -> Unit
 ) {

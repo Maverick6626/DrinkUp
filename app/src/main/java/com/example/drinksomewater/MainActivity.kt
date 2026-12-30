@@ -1,4 +1,4 @@
-package com.example.drinksomewater
+package com.example.drinkup
 
 import android.graphics.Color as AndroidColor
 import android.os.Bundle
@@ -19,7 +19,7 @@ import androidx.compose.runtime.*
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.unit.sp
-import com.example.drinksomewater.ui.theme.DrinkSomeWaterTheme
+import com.example.drinkup.ui.theme.DrinkUpTheme
 
 class MainActivity : ComponentActivity() {
 
@@ -52,7 +52,7 @@ class MainActivity : ComponentActivity() {
                 onDispose { }
             }
 
-            DrinkSomeWaterTheme(darkTheme = dark) {
+            DrinkUpTheme(darkTheme = dark) {
                 AppRoot(
                     repo = repo,
                     refreshKey = refreshKey,
